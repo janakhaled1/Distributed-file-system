@@ -1,0 +1,4 @@
+// RMI Security Policy - Grant all permissions for local testing
+grant {
+    permission java.security.AllPermission;
+};

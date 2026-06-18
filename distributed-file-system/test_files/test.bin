@@ -1,0 +1,4 @@
+# Create test file 3
+cat > test.bin << 'EOF'
+Binary content simulation
+EOF

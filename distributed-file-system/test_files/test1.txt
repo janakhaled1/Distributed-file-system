@@ -1,0 +1,3 @@
+cat > test1.txt << 'EOF'
+This is a test file for the distributed file system.
+EOF

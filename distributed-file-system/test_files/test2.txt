@@ -1,0 +1,3 @@
+cat > test2.txt << 'EOF'
+Distributed systems are amazing!
+EOF
